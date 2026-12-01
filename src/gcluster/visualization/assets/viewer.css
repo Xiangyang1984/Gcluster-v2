@@ -1,0 +1,12 @@
+body{font:15px system-ui,sans-serif;margin:24px;color:#233144;background:#f8fafc}
+header,section{background:white;border:1px solid #dbe3eb;padding:15px;margin-bottom:14px;border-radius:8px}
+h1{font-size:24px}
+svg{display:block;max-width:100%;overflow:visible}
+button,input{padding:6px}
+table{border-collapse:collapse}
+td,th{padding:7px;border-bottom:1px solid #ddd;text-align:left}
+pre{white-space:pre-wrap}
+summary{cursor:pointer}
+ .family{display:inline-block;margin:4px;padding:4px;border:1px solid #ddd}
+.row{margin:12px 0}
+
