@@ -1,0 +1,22 @@
+Gcluster v2.0-alpha.13 build validation
+
+Passed:
+- Python compileall for src, bin and tests.
+- AMRG_TOOL.pl Perl syntax check with a temporary Bio::SeqIO compile stub; target-server BioPerl runtime is not claimed.
+- Installer default/isolated profile routing simulated with a fake Conda executable; actual dependency solving remains a target-server check.
+- Perl syntax check: Gcluster.pl syntax OK.
+- CLI run --help includes --arg-tool and no longer exposes --functional-tool.
+- tests/functional_backend_test.py.
+- tests/smoke_test.py: 4 tests passed.
+- tests/alpha11_test.py: 6 tests passed.
+- tests/alpha4_test.py: 5 tests passed after alpha.13 functional backend update.
+- tests/functional_backend_test.py includes ARG backend selection, mapping normalization and GenBank round-trip tests.
+
+Not executed in the build container:
+- Conda dependency solving/installation (no Conda executable in the build container).
+- BioPerl module check against the target gcluster2 environment.
+- AMRG_TOOL real BLASTN run on Gcluster-prepared GenBank inputs.
+- AMRFinderPlus database initialization and real ARG run.
+- pubAutoTree core, marker and tANI end-to-end analyses.
+
+The package does not claim those server-side workflows have been end-to-end validated.

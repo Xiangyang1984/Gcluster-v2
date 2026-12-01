@@ -1,0 +1,45 @@
+alpha.17 focused tests (external tools mocked where applicable)
+test_blastp_graph (alpha3_test.OrthoMCLTests.test_blastp_graph) ... ok
+test_diamond_graph (alpha3_test.OrthoMCLTests.test_diamond_graph) ... ok
+test_malformed_mcl (alpha3_test.OrthoMCLTests.test_malformed_mcl) ... ok
+test_worker_failure (alpha3_test.OrthoMCLTests.test_worker_failure) ... ok
+test_adapter_honors_explicit_legacy_cutoff (orthomcl_parameters_test.OrthoMCLParameterTests.test_adapter_honors_explicit_legacy_cutoff) ... ok
+test_adapter_uses_original_defaults_not_generic_cutoffs (orthomcl_parameters_test.OrthoMCLParameterTests.test_adapter_uses_original_defaults_not_generic_cutoffs) ... ok
+test_cli_default_matches_original_gcluster (orthomcl_parameters_test.OrthoMCLParameterTests.test_cli_default_matches_original_gcluster) ... ok
+test_cutoff_validation (orthomcl_parameters_test.OrthoMCLParameterTests.test_cutoff_validation) ... ok
+test_recluster_accepts_an_explicit_legacy_cutoff (orthomcl_parameters_test.OrthoMCLParameterTests.test_recluster_accepts_an_explicit_legacy_cutoff) ... ok
+test_run_validation_normalizes_selected_orthomcl_cutoff (orthomcl_parameters_test.OrthoMCLParameterTests.test_run_validation_normalizes_selected_orthomcl_cutoff) ... ok
+test_tree_family_orthomcl_cutoff_is_also_validated (orthomcl_parameters_test.OrthoMCLParameterTests.test_tree_family_orthomcl_cutoff_is_also_validated) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 5.869s
+
+OK
+test_cli_exposes_new_controls (alpha15_test.Alpha15RepresentativeTests.test_cli_exposes_new_controls) ... ok
+test_display_modes (alpha15_test.Alpha15RepresentativeTests.test_display_modes) ... ok
+test_partial_gct_representatives_are_compared (alpha15_test.Alpha15RepresentativeTests.test_partial_gct_representatives_are_compared) ... ok
+test_recluster_reuses_saved_annotation (alpha15_test.Alpha15RepresentativeTests.test_recluster_reuses_saved_annotation) ... ok
+test_singleton_color_control (alpha15_test.Alpha15RepresentativeTests.test_singleton_color_control) ... ok
+test_counts_and_denominator (alpha11_test.ColorSelection.test_counts_and_denominator) ... ok
+test_highlights_and_compact_legend (alpha11_test.ColorSelection.test_highlights_and_compact_legend) ... ok
+test_distinct_and_colorblind (alpha11_test.ColorSelection.test_distinct_and_colorblind) ... ok
+test_large_cap_and_auto (alpha11_test.ColorSelection.test_large_cap_and_auto) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 3.275s
+
+OK
+New native-default and genome-rank tests:
+test_genome_ranking_and_legend (alpha17_test.Alpha17.test_genome_ranking_and_legend) ... ok
+test_native_commands (alpha17_test.Alpha17.test_native_commands) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.125s
+
+OK
+Perl syntax:
+src/gcluster/homology/orthomcl/run.pl syntax OK
+src/gcluster/homology/orthomcl/OrthoMCL_analysis.pm syntax OK
+Python compile:
+OK
+Limitations: broad alpha3 test invocation timed out before final result; the four OrthoMCL mock tests subsequently passed individually. Real external DIAMOND/BLASTP/MCL and other engine end-to-end tests not performed.

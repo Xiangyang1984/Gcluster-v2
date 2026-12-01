@@ -1,0 +1,23 @@
+Gcluster v2.0-alpha.12 verification record
+
+Passed:
+- Python compileall for src/ and bin/
+- perl -c Gcluster.pl
+- CLI `run --help` exposes functional-tool and amrfinder-plus options
+- Installer --dry-run routing with a mock Conda executable:
+  * sonicparanoid, panacota, gtdbtk each route to their own named environment
+  * r, amrfinder, nextflow route to gcluster2
+- tests/smoke_test.py: 4 passed
+- tests/alpha11_test.py: 6 passed
+- tests/alpha10_test.py: 2 passed
+- tests/alpha9_test.py: 8 passed
+
+Not verified in this build container:
+- Actual Conda solving/installation (target server Conda is not mounted here)
+- Actual AMRFinderPlus database download and biological run
+- Actual R package installation and tANI end-to-end run
+- Actual GTDB-Tk database and marker workflow
+- Full original AMRG_TOOL automated integration into Gcluster: original user-provided source is bundled unchanged, but an adapter for Gcluster internal genome records, database role mapping, and output parsing remains to be validated. The Gcluster-native AMRG-reference BLASTN module is not the same program.
+- tests/alpha8_test.py suite exceeded the 120-second execution window during test_end_to_end; no pass claim is made for that suite.
+
+Storage remains plain JSONL/TSV/FASTA/Newick and ordinary files. SQLite is not used as Gcluster's result database.

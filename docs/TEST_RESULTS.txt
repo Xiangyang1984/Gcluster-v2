@@ -1,0 +1,213 @@
+alpha.8: regression run before final all-engine default adjustment
+===== alpha2_test.py.log =====
+test_genomicdb_exact_version (__main__.Alpha2.test_genomicdb_exact_version) ... ok
+test_gff_embedded (__main__.Alpha2.test_gff_embedded) ... ok
+test_new_outputs_and_render (__main__.Alpha2.test_new_outputs_and_render) ... ok
+test_orthofinder_versions (__main__.Alpha2.test_orthofinder_versions) ... ok
+test_pan_csv (__main__.Alpha2.test_pan_csv) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 7.424s
+
+OK
+===== alpha3_test.py.log =====
+test_legacy_plain_file_schema (__main__.ColorTests.test_legacy_plain_file_schema) ... ok
+test_original_palette (__main__.ColorTests.test_original_palette) ... ok
+test_recolor_and_formats (__main__.ColorTests.test_recolor_and_formats) ... ok
+test_rna_annotation_and_style (__main__.ColorTests.test_rna_annotation_and_style) ... ok
+test_blastp_graph (__main__.OrthoMCLTests.test_blastp_graph) ... ok
+test_diamond_graph (__main__.OrthoMCLTests.test_diamond_graph) ... ok
+test_malformed_mcl (__main__.OrthoMCLTests.test_malformed_mcl) ... ok
+test_worker_failure (__main__.OrthoMCLTests.test_worker_failure) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 48.435s
+
+OK
+===== alpha4_test.py.log =====
+test_functional_hit_coordinates (__main__.Alpha4.test_functional_hit_coordinates) ... ok
+test_functional_pipeline (__main__.Alpha4.test_functional_pipeline) ... ok
+test_installer_dryrun (__main__.Alpha4.test_installer_dryrun) ... ok
+test_proteinortho_parser (__main__.Alpha4.test_proteinortho_parser) ... ok
+test_scope (__main__.Alpha4.test_scope) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 15.909s
+
+OK
+===== alpha5_test.py.log =====
+test_create_then_install_existing_and_paths (__main__.InstallerTest.test_create_then_install_existing_and_paths) ... ok
+test_single_default_and_all_preview (__main__.InstallerTest.test_single_default_and_all_preview) ... ok
+test_solve_only_and_base_guard (__main__.InstallerTest.test_solve_only_and_base_guard) ... ok
+test_solver_failure_and_missing_executable_no_config_change (__main__.InstallerTest.test_solver_failure_and_missing_executable_no_config_change) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 36.316s
+
+OK
+===== alpha6_test.py.log =====
+test_help_and_archive (__main__.Alpha6.test_help_and_archive) ... ok
+test_original_formulas (__main__.Alpha6.test_original_formulas) ... ok
+test_pipeline_metrics_replot (__main__.Alpha6.test_pipeline_metrics_replot) ... ok
+test_real_sequences_and_weights (__main__.Alpha6.test_real_sequences_and_weights) ... ok
+test_web_form (__main__.Alpha6.test_web_form) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 34.352s
+
+OK
+===== alpha7_test.py.log =====
+test_actual_perl_pipeline_mock_external (__main__.Test.test_actual_perl_pipeline_mock_external) ... ok
+test_ani_query_list_and_result_mapping (__main__.Test.test_ani_query_list_and_result_mapping) ... ok
+test_occupancy_ceil (__main__.Test.test_occupancy_ceil) ... ok
+test_paths_and_install (__main__.Test.test_paths_and_install) ... ok
+test_shared_config (__main__.Test.test_shared_config) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 23.980s
+
+OK
+===== alpha8_test.py.log =====
+test_cache_tamper (__main__.Test.test_cache_tamper) ... ok
+test_end_to_end (__main__.Test.test_end_to_end) ... ok
+test_partial_and_occupancy (__main__.Test.test_partial_and_occupancy) ... ok
+test_plan (__main__.Test.test_plan) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 52.231s
+
+OK
+===== smoke_test.py.log =====
+test_coverage (__main__.Regression.test_coverage) ... ok
+test_pipeline (__main__.Regression.test_pipeline) ... ok
+test_similarity_order (__main__.Regression.test_similarity_order) ... ok
+test_zip_security (__main__.Regression.test_zip_security) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 20.911s
+
+OK
+===== Final alpha8 all-engine default adjustment =====
+test_cache_tamper (__main__.Test.test_cache_tamper) ... ok
+test_end_to_end (__main__.Test.test_end_to_end) ... ok
+test_partial_and_occupancy (__main__.Test.test_partial_and_occupancy) ... ok
+test_plan (__main__.Test.test_plan) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 39.979s
+
+OK
+Real external bioinformatics executable integration and Conda solve not performed; mock executables in integration tests.
+
+=== Alpha.9 development tests ===
+External biological executables mocked in integration tests; no real GTDB-Tk/tANI/RAxML validation.
+
+--- a9final.log ---
+test_codon (__main__.Test.test_codon) ... ok
+test_core_and_marker_multimethod (__main__.Test.test_core_and_marker_multimethod) ... ok
+test_modes_and_profiles (__main__.Test.test_modes_and_profiles) ... ok
+test_native_and_import (__main__.Test.test_native_and_import) ... ok
+test_native_mock_inference (__main__.Test.test_native_mock_inference) ... ok
+test_tani_contract (__main__.Test.test_tani_contract) ... ok
+test_zero_core_continues (__main__.Test.test_zero_core_continues) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 32.834s
+
+OK
+
+--- a9similarity.log ---
+test_similarity_tree (__main__.Test.test_similarity_tree) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 4.670s
+
+OK
+
+--- a9alpha8.log ---
+test_cache_tamper (__main__.Test.test_cache_tamper) ... ok
+test_end_to_end (__main__.Test.test_end_to_end) ... ok
+test_partial_and_occupancy (__main__.Test.test_partial_and_occupancy) ... ok
+test_plan (__main__.Test.test_plan) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 96.611s
+
+OK
+
+--- a9smoke.log ---
+test_coverage (__main__.Regression.test_coverage) ... ok
+test_pipeline (__main__.Regression.test_pipeline) ... ok
+test_similarity_order (__main__.Regression.test_similarity_order) ... ok
+test_zip_security (__main__.Regression.test_zip_security) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 19.287s
+
+OK
+
+--- a9test6b.log ---
+test_help_and_archive (__main__.Alpha6.test_help_and_archive) ... ok
+test_original_formulas (__main__.Alpha6.test_original_formulas) ... ok
+test_pipeline_metrics_replot (__main__.Alpha6.test_pipeline_metrics_replot) ... ok
+test_real_sequences_and_weights (__main__.Alpha6.test_real_sequences_and_weights) ... ok
+test_web_form (__main__.Alpha6.test_web_form) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 32.857s
+
+OK
+
+Earlier 7 alpha.9 tests and alpha.8/smoke/alpha.6 regression tests ran before final similarity engine addition; final similarity-specific test ran after it.
+Perl entry and bundled Tree_Pipeline.pl syntax OK; Python compileall OK.
+
+--- alpha.10 context-only palette ---
+alpha10_test.py: 2/2 passed (global-only members, singleton, anchor and override, local denominator, contiguous palette rank, actual global fixture, unchanged assignments, stable replot and HTML).
+smoke_test.py: 4/4 passed.
+alpha6_test.py: 5/5 passed.
+alpha3_test.py: original palette, legacy plain-file schema, recolor and formats passed; timed out in RNA annotation/style test; remaining tests not rerun in this release. No assertion failure observed in completed tests. Real external tools not retested.
+
+--- alpha.11 visual-only family filtering ---
+--- alpha11 ---
+test_counts_and_denominator (__main__.ColorSelection.test_counts_and_denominator) ... ok
+test_distinct_and_colorblind (__main__.ColorSelection.test_distinct_and_colorblind) ... ok
+test_help_and_web (__main__.ColorSelection.test_help_and_web) ... ok
+test_highlights_and_compact_legend (__main__.ColorSelection.test_highlights_and_compact_legend) ... ok
+test_large_cap_and_auto (__main__.ColorSelection.test_large_cap_and_auto) ... ok
+test_replot_and_graphs (__main__.ColorSelection.test_replot_and_graphs) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 6.581s
+
+OK
+--- alpha10 ---
+test_global_projection_replot_stable (__main__.ContextColors.test_global_projection_replot_stable) ... ok
+test_scope_rank_singletons_and_anchor (__main__.ContextColors.test_scope_rank_singletons_and_anchor) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 5.514s
+
+OK
+--- smoke ---
+test_coverage (__main__.Regression.test_coverage) ... ok
+test_pipeline (__main__.Regression.test_pipeline) ... ok
+test_similarity_order (__main__.Regression.test_similarity_order) ... ok
+test_zip_security (__main__.Regression.test_zip_security) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 14.290s
+
+OK
+--- alpha4 ---
+test_functional_hit_coordinates (__main__.Alpha4.test_functional_hit_coordinates) ... ok
+test_functional_pipeline (__main__.Alpha4.test_functional_pipeline) ... ok
+test_installer_dryrun (__main__.Alpha4.test_installer_dryrun) ... ok
+test_proteinortho_parser (__main__.Alpha4.test_proteinortho_parser) ... ok
+test_scope (__main__.Alpha4.test_scope) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 10.729s
+
+OK
+
+alpha.6 / alpha.9 full suites were interrupted by the execution limit; no complete pass claimed. External tool integration and real large-scale performance not rerun.

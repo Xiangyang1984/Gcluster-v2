@@ -1,0 +1,38 @@
+Gcluster v3 alpha.16 — focused verification record
+
+Build scope
+- Base package: Gcluster_alpha15_download.zip
+- Original reference source: user-supplied Gcluster.tar.gz
+- Change scope: OrthoMCL defaults, search/MCL thread behavior, CLI cutoff wiring,
+  recluster parameter persistence, documentation and regression tests.
+
+Passed tests
+- python tests/orthomcl_parameters_test.py: 7 tests passed.
+- python tests/alpha3_test.py OrthoMCLTests: 4 tests passed.
+  The Perl OrthoMCL graph implementation was exercised with mocked BLASTP,
+  DIAMOND and MCL executables, including worker failure and malformed MCL output.
+- python tests/alpha15_test.py: 5 tests passed.
+- python tests/smoke_test.py: 4 tests passed.
+- python tests/alpha10_test.py: 2 tests passed.
+- python tests/alpha11_test.py: 6 tests passed.
+- python tests/functional_backend_test.py: passed.
+- python tests/amrg_tool_synthetic_test.py: passed.
+- python tests/alpha2_test.py: 5 tests passed.
+- python tests/alpha4_test.py: 5 tests passed.
+- python tests/alpha5_test.py: 4 tests passed.
+- perl -c src/gcluster/homology/orthomcl/OrthoMCL_analysis.pm: syntax OK.
+- perl -c src/gcluster/homology/orthomcl/run.pl: syntax OK.
+- Python py_compile for changed Python modules: passed.
+- CLI help exposes --orthomcl-cutoff.
+
+Limitations
+- Real BLASTP/DIAMOND/MCL execution on biological genome data was not run in this
+  build environment because those external executables are not installed here.
+- Some older pubAutoTree integration tests require a configured Perl Conda
+  environment and the bundled TrimAl executable. Those dependencies were not
+  available in this build environment, so no claim is made that every optional
+  third-party integration test passes.
+- The tests establish parameter wiring and mocked execution, not identical
+  family membership on real data. A biological equivalence benchmark should
+  compare the original Gcluster and alpha.16 on the same annotated genomes,
+  same local context protein set, BLASTP version and MCL version.

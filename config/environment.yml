@@ -1,0 +1,24 @@
+# Core-only alternative to install.sh; use installer to configure paths.
+name: gcluster2
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - python>=3.10,<3.13
+  - perl
+  - perl-bioperl
+  - bash
+  - biopython
+  - numpy
+  - scipy
+  - rapidfuzz
+  - prodigal
+  - diamond
+  - mmseqs2
+  - blast
+  - mcl
+  - hmmer
+  - cairosvg
+  - mafft
+  - iqtree=2

@@ -1,0 +1,27 @@
+Gcluster v2.0-alpha.14 build validation
+
+Passed in the build container:
+- Python compileall for src, bin and tests.
+- tests/functional_backend_test.py: CLI ARG backend selection, mapping parser, prepared Whole_gene/Whole_TFT staging, coordinate conversion, and assertion that AMRG_TOOL is invoked with -Ss T.
+- tests/amrg_tool_synthetic_test.py: full Python-adapter-to-original-Perl integration for both ARG and VF using stub Bio::SeqIO, BLASTN and makeblastdb; verified mapping/statistics, ARG/VF output normalization, optional -Ef extraction, paths containing spaces, and that Prodigal is not invoked.
+- tests/smoke_test.py: 4 tests passed.
+- tests/alpha2_test.py: 5 tests passed.
+- tests/alpha3_test.py: 8 tests passed in one run; a later repeat intermittently stalled in its worker-failure subprocess test, so rerun this legacy test in the target environment.
+- tests/alpha4_test.py: 5 tests passed.
+- tests/alpha5_test.py: 4 installer tests passed with a fake Conda executable; verifies prefix-based installation, default/optional profiles, solve-only behavior and safe failure handling.
+- tests/alpha10_test.py: 2 tests passed.
+- tests/alpha11_test.py: 6 tests passed.
+- Perl syntax: Gcluster.pl syntax OK; AMRG_TOOL.pl and AMRG.pm compiled as part of the synthetic adapter integration with a temporary Bio::SeqIO stub.
+- Installer routing is exercised with fake Conda; default profiles include the AMRG_TOOL BioPerl runtime, while AMRFinderPlus remains optional.
+- CLI help includes --functional-annotation, --arg-tool, --functional-extract-fasta and AMRG_TOOL cutoff options.
+- Bundled reference integrity: all 8,139 ARG and 33,977 VF reference IDs in the respective id_list files matched FASTA IDs exactly (no missing or unmapped IDs).
+
+Not validated as real target-server workflows:
+- Conda dependency solving and installation (no target Conda installation/network solver in the build container).
+- BioPerl runtime against the actual installed target gcluster2 environment; the synthetic test supplies a minimal Bio::SeqIO compile stub.
+- Real BLASTN searches against the bundled ARG/VFDB databases on biological genomes.
+- AMRFinderPlus database initialization and real ARG calling.
+- pubAutoTree core/marker/tANI end-to-end execution on the target server. The legacy alpha.7-alpha.9 integration tests that invoke pubAutoTree could not run here because program_paths.conf points PERL to the configured Conda environment gcluster2, which is not installed in this build container.
+- The alpha.6 large sequence-metric pipeline test was not rerun in this build pass.
+
+The AMRG_TOOL synthetic tests verify the data hand-off, skip-annotation contract and software plumbing only. They do not establish biological sensitivity/specificity or replace real-data verification. No real-data biological results are claimed by this package build.

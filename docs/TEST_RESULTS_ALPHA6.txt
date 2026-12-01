@@ -1,0 +1,78 @@
+Gcluster v2.0-alpha.6 verification
+Actual RapidFuzz and SciPy sequence calculations; synthetic test inputs, simulated external tools/Conda where indicated.
+Final alpha.6 and smoke tests rerun after staging changes. Earlier regression suites run during alpha.6 implementation.
+
+test_coverage (__main__.Regression.test_coverage) ... ok
+test_pipeline (__main__.Regression.test_pipeline) ... ok
+test_similarity_order (__main__.Regression.test_similarity_order) ... ok
+test_zip_security (__main__.Regression.test_zip_security) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 7.421s
+
+OK
+
+test_genomicdb_exact_version (__main__.Alpha2.test_genomicdb_exact_version) ... ok
+test_gff_embedded (__main__.Alpha2.test_gff_embedded) ... ok
+test_new_outputs_and_render (__main__.Alpha2.test_new_outputs_and_render) ... ok
+test_orthofinder_versions (__main__.Alpha2.test_orthofinder_versions) ... ok
+test_pan_csv (__main__.Alpha2.test_pan_csv) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 2.197s
+
+OK
+
+test_legacy_plain_file_schema (__main__.ColorTests.test_legacy_plain_file_schema) ... ok
+test_original_palette (__main__.ColorTests.test_original_palette) ... ok
+test_recolor_and_formats (__main__.ColorTests.test_recolor_and_formats) ... ok
+test_rna_annotation_and_style (__main__.ColorTests.test_rna_annotation_and_style) ... ok
+test_blastp_graph (__main__.OrthoMCLTests.test_blastp_graph) ... ok
+test_diamond_graph (__main__.OrthoMCLTests.test_diamond_graph) ... ok
+test_malformed_mcl (__main__.OrthoMCLTests.test_malformed_mcl) ... ok
+test_worker_failure (__main__.OrthoMCLTests.test_worker_failure) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 26.567s
+
+OK
+
+test_functional_hit_coordinates (__main__.Alpha4.test_functional_hit_coordinates) ... ok
+test_functional_pipeline (__main__.Alpha4.test_functional_pipeline) ... ok
+test_installer_dryrun (__main__.Alpha4.test_installer_dryrun) ... ok
+test_proteinortho_parser (__main__.Alpha4.test_proteinortho_parser) ... ok
+test_scope (__main__.Alpha4.test_scope) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 5.803s
+
+OK
+
+test_create_then_install_existing_and_paths (__main__.InstallerTest.test_create_then_install_existing_and_paths) ... ok
+test_single_default_and_all_preview (__main__.InstallerTest.test_single_default_and_all_preview) ... ok
+test_solve_only_and_base_guard (__main__.InstallerTest.test_solve_only_and_base_guard) ... ok
+test_solver_failure_and_missing_executable_no_config_change (__main__.InstallerTest.test_solver_failure_and_missing_executable_no_config_change) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 16.800s
+
+OK
+
+test_help_and_archive (__main__.Alpha6.test_help_and_archive) ... ok
+test_original_formulas (__main__.Alpha6.test_original_formulas) ... ok
+test_pipeline_metrics_replot (__main__.Alpha6.test_pipeline_metrics_replot) ... ok
+test_real_sequences_and_weights (__main__.Alpha6.test_real_sequences_and_weights) ... ok
+test_web_form (__main__.Alpha6.test_web_form) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 15.173s
+
+OK
+
+Gcluster.pl syntax OK
+src/gcluster/homology/orthomcl/run.pl syntax OK
+Bash syntax OK
+Python compilation OK
+JavaScript syntax OK
+
+No archive runtime references; final metric sanity checks passed.

@@ -1,0 +1,35 @@
+Gcluster v3 alpha.15 verification record
+=======================================
+
+Build:
+- Source: user-supplied Gcluster_v2_alpha14(1).zip (confirmed by user to be the Gcluster-v3 alpha.14 code line).
+- Internal version updated to 2.0.0-alpha.15.
+- Python source compilation: PASS (`compileall` on src).
+
+Focused regression suites (PASS):
+- smoke_test.py: 4 tests
+- alpha2_test.py: 5 tests
+- alpha4_test.py: 5 tests
+- alpha5_test.py: 4 tests
+- alpha6_test.py: 5 tests
+- alpha10_test.py: 2 tests
+- alpha11_test.py: 6 tests
+- alpha15_test.py: 5 tests
+- functional_backend_test.py: PASS
+- amrg_tool_synthetic_test.py: PASS
+
+New alpha.15 integration checks:
+- Synthetic project full run followed by `recluster --cluster-tool exact --cluster-scope local`: PASS.
+- Recluster preserved `03_Genomic_Context/region_manifest.tsv` and wrote `00_Project/recluster_history.tsv`.
+- Plot display modes `all`, `representatives`, and `top` were exercised on the synthetic project: PASS.
+- New representative similarity test confirmed that partial GCT representatives are included and all possible pairs are evaluated under the exact cap: PASS.
+- CLI help/parser checks for `recluster`, similarity scope/order, display modes and color controls: PASS.
+- Web form test verifies the new similarity/display controls: PASS.
+
+Environment-limited tests:
+- alpha7_test.py, alpha8_test.py and one alpha9_test.py PubAutoTree integration test cannot complete in this build container because the local Conda environment referenced by `program_paths.conf` (`/home/xiangyang/miniconda3/envs/gcluster2`) is not present here. The preflight reports the PERL environment as unavailable. The bundled trimAl/ModelTest-NG/ClonalFrameML binaries are included in the package; executable mode bits are preserved in the final ZIP.
+- alpha3_test.py exceeded the execution time limit during its malformed-MCL test. Tests completed before the timeout passed; the suite is recorded as incomplete, not passed.
+- `real_tools_test.py` was not run because it requires configured external bioinformatics executables and data.
+
+Important scope note:
+- The supplied `test_out.tar.gz` used for inspection is a trimmed result archive and does not contain the complete `00_Project/tables` JSONL working database. The alpha.15 `recluster` and native `plot` workflows require the original complete project directory. Synthetic full-project integration was used to validate the new workflows.

@@ -1,0 +1,16 @@
+# Replace every path and account before installing as a systemd service.
+[Unit]
+Description=Gcluster v2 trusted-user analysis service
+After=network.target
+[Service]
+Type=simple
+User=gcluster
+Group=gcluster
+WorkingDirectory=/opt/Gcluster-v2
+ExecStart=/usr/bin/perl /opt/Gcluster-v2/Gcluster.pl serve --config /opt/Gcluster-v2/program_paths.conf --jobs /var/lib/gcluster/jobs --host 127.0.0.1 --port 8080 --threads 30 --max-queued-jobs 8 --max-upload-mb 512
+Restart=on-failure
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,16 @@
+profile	packages	tools
+core	python>=3.10,<3.13 perl bash biopython numpy scipy rapidfuzz prodigal diamond mmseqs2 blast mcl hmmer cairosvg mafft iqtree=2	PYTHON:python PERL:perl BASH:bash PRODIGAL:prodigal DIAMOND:diamond MMSEQS:mmseqs BLASTP:blastp BLASTN:blastn TBLASTN:tblastn MAKEBLASTDB:makeblastdb MCL:mcl HMMSEARCH:hmmsearch CAIROSVG:cairosvg MAFFT:mafft IQTREE2:iqtree2|iqtree
+orthofinder	orthofinder=3	ORTHOFINDER:orthofinder
+roary	roary	ROARY:roary QUERY_PAN_GENOME:query_pan_genome PAN_GENOME_CORE_ALIGNMENT:pan_genome_core_alignment
+panaroo	panaroo	PANAROO:panaroo
+panta	panta	PANTA:panta
+sonicparanoid	python=3.10 sonicparanoid=2.0.9	SONICPARANOID:sonicparanoid
+proteinortho	proteinortho	PROTEINORTHO:proteinortho6.pl|proteinortho6|proteinortho
+panacota	python=3.10 panacota=1.4.0 prokka=1.14.5	PANACOTA:PanACoTA
+prokka	prokka	PROKKA:prokka
+phylogeny	muscle raxml-ng fasttree skani snp-sites openjdk matplotlib pandas	MUSCLE:muscle RAXML_NG:raxml-ng FASTTREE:fasttree|FastTree SKANI:skani SNP_SITES:snp-sites JAVA:java
+gtdbtk	python=3.10 gtdbtk=2.4.0	GTDBTK:gtdbtk
+r	r-base=4.4.0 r-ape r-phangorn r-mass r-matrix r-reshape2 r-openmx r-stringr	RSCRIPT:Rscript
+amrfinder	ncbi-amrfinderplus	AMRFINDER:amrfinder AMRFINDER_UPDATE:amrfinder_update
+nextflow	nextflow	NEXTFLOW:nextflow
+amrg_tool	perl-bioperl	PERL:perl
